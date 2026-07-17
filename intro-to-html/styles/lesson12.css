@@ -1,0 +1,149 @@
+.b12,
+      .a12{
+        display: flex;
+        flex-direction: row;
+      }
+
+      .lightblue{
+        background-color: lightblue;
+      }
+
+      .lightpink{
+        background-color: lightpink;
+      }
+
+      .c12{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+      }
+
+      .d12{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-style: solid;
+        border-color: gray;
+        height: 50px;
+      }
+
+      .box{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 6px 12px 6px 12px;
+      }
+
+      .num{
+        border: none;
+        background-color: rgb(0, 132, 255);
+        border-radius: 10px;
+        color: white;
+        padding-left: 8px;
+        padding-right: 8px;
+        
+      }
+
+      .e12{
+        box-shadow: 0 0 1px 1px rgb(143, 141, 141);
+        border-radius: 5px;
+      }
+
+      div{
+        font-family: Arial;
+      }
+
+      p{
+        font-family: Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .pic{
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 30px;
+      }
+
+      .name{
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+
+      .about{
+        color: rgb(101, 99, 99);
+        margin-bottom: 4px;
+      }
+
+      .fame{
+        color: rgb(101, 99, 99);
+        font-size: 13px;
+      }
+
+      .profile-picture{
+        margin-right: 10px;
+      }
+
+      .info{
+        width: 200px;
+      }
+
+      .follow{
+        color: white;
+        background-color: rgb(0, 119, 255);
+        border: none;
+        padding: 7px 10px 7px 10px;
+        font-size: 15px;
+        border-radius: 5px;
+        font-weight: 500;
+      }
+
+      .button{
+        vertical-align: top;
+        margin-top: 15px;
+      }
+
+      .profile{
+        display: flex;
+        flex-direction: row;
+        margin-top: 10px;
+        align-items: center;
+      }
+
+      .f12{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        background-color: rgb(137, 61, 209);
+        padding: 8px 8px 8px 8px;
+      }
+
+      .search{
+        margin-right: 30px;
+        margin-left: 30px;
+      }
+
+      .search-bar{
+        border-radius: 15px;
+        border: none;
+        padding: 4px 10px 4px 13px ;
+        width: 400px;
+      }
+
+      .down-button{
+        color: white;
+        border-style: solid;
+        border-color: white;
+        background-color: rgb(137, 61, 209);
+        border-width: 1px;
+        padding: 5px 10px 5px 10px;
+      }
+
+      .matter{
+        color: white;
+        font-size: 13px;
+        font-weight: bold;
+      }

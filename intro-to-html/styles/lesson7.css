@@ -1,0 +1,101 @@
+
+p{
+  font-family: Arial;
+}
+
+.lilo{
+  width: 200px;
+  border-color: red;
+  border-radius: 15px;
+  border-style: solid;
+  border-width: 3px;
+}
+
+.flower{
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.flo{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 400px;
+}
+
+.box{
+  border-color: rgb(203, 197, 197);
+  border-style: solid;
+  border-radius: 5px;
+  padding-left: 6px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  width: 130px;
+}
+
+.search{
+  width: 300px;
+  padding-left: 8px;
+  border-radius: 13px;
+  border: none;
+  box-shadow: 1px 1px 3px rgb(95, 92, 92);
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.ema{
+  color: rgb(87, 87, 87);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.emai{
+  border-style: solid;
+  border-color: rgb(110, 103, 103);
+  width: 288px;
+  border-radius: 5px;
+  height: 22px;
+  margin-bottom: 3px;
+}
+
+.by{
+  color: rgb(94, 93, 93);
+  font-size: 12px;
+}
+
+.agr{
+  background-color: rgb(4, 136, 224);
+  border: none;
+  border-radius: 15px;
+  padding: 10px 110px 10px 110px;
+  color: white;
+  font-size: 14px;
+}
+
+.prof{
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 200px;
+  border-color: brown;
+  border-style: solid;
+  vertical-align: middle;
+}
+
+.what{
+  vertical-align: middle;
+  color: rgb(99, 98, 98);
+  font-size: 15px;
+}
+
+.tweet{
+  border: none;
+  border-radius: 15px;
+  background-color: rgb(79, 162, 251);
+  color: white;
+  padding: 5px 12px 5px 12px;
+  vertical-align: middle;
+  font-weight: bold;
+}

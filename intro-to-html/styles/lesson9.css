@@ -1,0 +1,149 @@
+.color-box{
+  background-color: red;
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+}
+
+.color-circle{
+  background-color: green;
+  border-radius: 25px;
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+}
+
+p{
+  font-family: Arial;
+}
+
+.c9{
+  width: 200px;
+  display: inline-block;
+}
+
+.heading{
+  color: white;
+  font-weight: bold;
+  margin-left: 8px;
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.d9{
+  background-color: black;
+  width: 290px;
+  height: 90px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.matter{
+  color: rgb(164, 163, 163);
+  margin-left: 8px;
+  font-size: 12px; 
+}
+
+.prof{
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 200px;
+  border-color: brown;
+  border-style: solid;
+  vertical-align: middle;
+}
+
+.what{
+  vertical-align: middle;
+  color: rgb(99, 98, 98);
+  font-size: 15px;
+  display: inline-block;
+  margin-right: 70px;
+}
+
+.tweet{
+  border: none;
+  border-radius: 15px;
+  background-color: rgb(79, 162, 251);
+  color: white;
+  padding: 5px 12px 5px 12px;
+  vertical-align: middle;
+  font-weight: bold;
+}
+
+.profile{
+  box-shadow: 0 0 5px 3px rgba(0, 0, 0,0.3);
+  width: 330px;
+  padding: 5px 5px 5px 5px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.cat{
+  width: 150px;
+  margin-top: 0;
+}
+
+.auth{
+  font-weight: bold;
+  margin-top: 5px;
+  margin-bottom: 4px;
+  margin-left: 6px;
+}
+
+.followers{
+  color: rgb(83, 82, 82);
+  margin-top: 0;
+  font-size: 13px;
+  margin-left: 6px;
+  margin-bottom: 8px;
+}
+
+.friend{
+  border: none;
+  color: white;
+  background-color: rgb(0, 102, 255);
+  padding: 7px 14px 7px 14px;
+  font-size: 13px;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  margin-left: 6px;
+  margin-top: 0;
+}
+
+.icon{
+  box-shadow: 0 0 5px 5px rgb(139, 137, 137);
+  width: 150px;
+  margin-top: 10px;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.logo{
+  width: 250px;
+  margin-bottom: 0;
+}
+
+.search{
+  width: 500px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 30px;
+  border: none;
+  box-shadow: 1px 1px 3px rgb(95, 92, 92);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  font-size: 16px;
+}
+
+.goog{
+  border: none;
+  padding: 10px 10px 10px 10px;
+  margin-top: 30px;
+  margin-right: 8px;
+}
+
+.google{
+  text-align: center;
+}

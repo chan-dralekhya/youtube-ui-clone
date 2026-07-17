@@ -1,0 +1,180 @@
+.taho{
+  font-family: Tahoma;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.big{
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 24px;
+  width: 300px;
+}
+
+.sal{
+  font-style: italic;
+  color: rgb(197, 20, 20);
+  font-size: 16px;
+  font-weight: none;
+  line-height: 24px;;
+}
+
+.htm{
+  font-family: Verdana;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+.beg{
+  font-family: Verdana;
+  color: gray;
+  font-size: 15px;
+  margin-top: 0;
+}
+
+.in{
+  font-family: Verdana;
+  font-size: 15px;
+  width: 270px;
+  margin-bottom: 20px;
+}
+
+.get{
+  color: white;
+  background-color: green;
+  border-radius: 5px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border: none;
+}
+
+.sho{
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.see{
+  font-family: Arial;
+  text-align: center;
+  font-size: 15px;
+  margin-top: 0;
+}
+
+.l{
+  font-family: Arial;
+  text-align: center;
+  font-size: 15px;
+  color: blue;
+}
+
+.new{
+  text-align: center;
+  color: rgb(236, 111, 8);
+  font-weight: bold;
+  font-family: Arial;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.mac{
+  text-align: center;
+  font-weight: bold;
+  font-family: Arial;
+  margin-top: 0;
+  margin-bottom: 5px ;
+}
+
+.sup{
+  text-align: center;
+  font-weight: bold;
+  font-family: Arial;
+  margin-top: 0;
+  font-size: 27px;
+  margin-bottom: 9px;
+}
+
+.fro{
+  text-align: center;
+  font-family: Arial;
+  margin-top: 0;
+  font-size: 12px;
+}
+
+.buy{
+  font-family: Arial;
+  margin-top: 0;
+  font-size: 12px;
+  background-color: rgb(25, 116, 227);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding-left: 9px;
+  padding-right: 9px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.num{
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.num-u{
+  color: gray;
+  font-size: 13px;
+  margin-left: 2px;
+}
+
+.nums{
+  font-family: Arial;
+  color: green;
+  font-size: 13px;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.aft{
+  color: gray;
+  font-family: Arial;
+  font-size: 13px;
+  margin-top: 0;
+}
+
+.r{
+  color: rgba(184, 27, 13, 0.896);
+}
+
+.free{
+  font-family: Arial;
+  margin-bottom: 6px;
+}
+
+.free-o{
+  font-weight: bold;
+}
+
+.free-t{
+  color: gray;
+}
+
+.fre{
+  font-family: Arial;
+  width: 500px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.fr{
+  font-family: Arial;
+}
+.f{
+  color: rgb(45, 124, 227);
+}

@@ -1,0 +1,102 @@
+.email-box,
+.name-box{
+  display: block;
+  margin-bottom: 5px;
+}
+
+.para{
+  display: inline-block;
+  width: 200px;
+  vertical-align: middle;
+}
+
+.yes,
+.no{
+  vertical-align: middle;
+}
+
+.logo{
+  width: 200px;
+  display: block;
+  margin-bottom: 0;
+  margin-left: 150px;
+}
+
+.search{
+  width: 500px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 30px;
+  border: none;
+  box-shadow: 1px 1px 3px rgb(95, 92, 92);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  font-size: 16px;
+  display: block;
+}
+
+.last-name,
+.first-name{
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgb(193, 189, 189);
+  margin-top: 10px;
+  padding: 5px 0 5px 10px;
+  width: 120px;
+}
+
+.email{
+  display: block;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgb(193, 189, 189);
+  margin-top: 10px;
+  padding: 5px 0 5px 10px;
+  width: 255px;
+}
+
+.sign{
+  padding: 10px 110px 10px 110px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(59, 106, 248);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+}
+
+.uber{
+  font-family: Arial;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.from,
+.to{
+  display: block;
+  border: none;
+  background-color: rgba(227, 222, 222, 0.708);
+  padding: 10px 10px 10px 10px;
+  width: 260px;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.request{
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 12px 10px 12px;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-right: 12px;
+}
+
+.later{
+  border: none;
+  padding: 10px 12px 10px 12px;
+  font-size: 12px;
+  background-color: rgba(227, 222, 222, 0.708);
+}

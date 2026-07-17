@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>lesson13</title>
+    <style>
+      p{
+        font-family: Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .items{
+        color: white;
+        background-color: black;
+      }
+
+      .a13{
+        display: flex;
+        height: 50px;
+        margin-bottom: 20px;
+      }
+
+      .a13-inter{
+        background-color: lightpink;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 100px;
+      }
+
+      .box{
+        width: 200px;
+        background-color: lightblue;
+      }
+
+      .flex-box{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .profile-pic{
+        height: 40px;
+        width: 40px;
+        border-radius: 20px;
+        object-fit: cover;
+      }
+
+      .inbox{
+        color: rgb(160, 158, 158);
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+
+      .name{
+        font-weight: bold;
+        font-size: 15px;
+      }
+      
+      .sales{
+        font-size: 13px;
+        font-weight: bold;
+        margin-top: 0;
+      }
+
+      .matter{
+        display: flex;
+        margin-bottom: 0;
+        height: 20px;
+      }
+
+      .image{
+        margin-right: 7px;
+      }
+
+      .info{
+        margin-bottom: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="a13">
+      <div class="a13-inter">
+        <div class="items">item1</div>
+      </div>
+      <div class="box"> </div>
+    </div>
+
+    <div class="a13">
+      <div class="a13-inter">  </div>
+      <div class="box">
+        row1
+        <div class="flex-box">
+          <div class="items">row2</div>
+          <div class="items">row2</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="inbox">ALL INBOXES</p>
+      <div class="matter">
+        <div class="image">
+          <img class="profile-pic" src="pictures/cat.jpeg">
+        </div>
+        <div style="
+        display: flex;
+        flex-direction: column;
+        ">
+          <div class="matter flex-box info">
+            <div>
+              <p class="name">Chewy Promotions</p>
+            </div>
+            <div>
+              <p class="inbox">4&#58;58 PM</p>
+            </div>
+          </div>
+          <div class="info">
+            <p class="sales">Biggest sales of the year&#33;</p>
+          </div>
+          <div class="info">
+            <p class="inbox">Hey there&#33; We're writing to tell you about our...</p>
+          </div>  
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

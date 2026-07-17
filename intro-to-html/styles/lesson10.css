@@ -1,0 +1,133 @@
+p{
+  font-family: Arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pic{
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.name{
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.about{
+  color: rgb(101, 99, 99);
+  margin-bottom: 4px;
+}
+
+.fame{
+  color: rgb(101, 99, 99);
+  font-size: 13px;
+}
+
+.profile-picture{
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.info{
+  display: inline-block;
+  width: 200px;
+}
+
+.follow{
+  color: white;
+  background-color: rgb(0, 119, 255);
+  border: none;
+  padding: 7px 10px 7px 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.button{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 15px;
+}
+
+.profile{
+  margin-bottom: 10px;
+}
+
+.video-name{
+  font-weight: 700;
+  width: 240px;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.author,
+.views{
+  color: rgb(84, 82, 82);
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.image{
+  width: 150px;
+}
+
+.pre-view{
+  display: inline-block;
+}
+
+.matter{
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 3px;
+}
+
+.main{
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.naam{
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.prof{
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.infor{
+  color: rgb(79, 75, 75);
+  font-size: 12px;
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 4px;
+}
+
+.butt{
+  color: white;
+  background-color: rgb(0, 94, 255);
+  border: none;
+  border-radius: 5px;
+  padding: 7px 13px 7px 13px;
+  font-size: 13px;
+}
+
+.box{
+  width: 150px;
+  box-shadow: 0 0 5px 3px rgb(161, 158, 158);
+  height: 245px;
+}
+
+.neim,
+.pic-and,
+.but{
+  margin-left: 5px;
+  margin-top: 3px;
+}
